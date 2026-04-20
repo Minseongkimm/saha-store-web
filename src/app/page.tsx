@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import styles from "./page.module.css";
 import { AppPlatform, useAppDetection } from "@/hooks/useAppDetection";
 import { useKeyboardAvoidance } from "@/hooks/useKeyboardAvoidance";
@@ -350,10 +351,14 @@ export default function Home() {
     >
       <div className={styles.content}>
         <section className={styles.heroBanner} aria-label="홈 배너">
-          <img
+          <Image
             src="/home_banner.png"
             alt="사바 홈 배너"
             className={styles.heroBannerImage}
+            width={1200}
+            height={400}
+            priority
+            sizes="(max-width: 768px) 100vw, 1200px"
           />
         </section>
 
