@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-04-20T01:44:03.677Z",
+  "url": "https://saha-store-web.vercel.app/",
+  "performanceScore": [
+    97,
+    98,
+    98
+  ],
+  "metrics": {
+    "FCP": {
+      "key": "first-contentful-paint",
+      "unit": "ms",
+      "run1": 801.8614999999999,
+      "run2": 860.6854999999998,
+      "run3": 816.3389999999999,
+      "avg": 826.2953333333331,
+      "median": 816.3389999999999
+    },
+    "LCP": {
+      "key": "largest-contentful-paint",
+      "unit": "ms",
+      "run1": 2505.8315000000002,
+      "run2": 2473.5824999999995,
+      "run3": 2464.987,
+      "avg": 2481.467,
+      "median": 2473.5824999999995
+    },
+    "CLS": {
+      "key": "cumulative-layout-shift",
+      "unit": "score",
+      "run1": 0,
+      "run2": 0,
+      "run3": 0,
+      "avg": 0,
+      "median": 0
+    },
+    "TTI": {
+      "key": "interactive",
+      "unit": "ms",
+      "run1": 2513.3705,
+      "run2": 2488.9452,
+      "run3": 2480.2838,
+      "avg": 2494.1998333333336,
+      "median": 2488.9452
+    },
+    "TBT": {
+      "key": "total-blocking-time",
+      "unit": "ms",
+      "run1": 29,
+      "run2": 40,
+      "run3": 11,
+      "avg": 26.666666666666668,
+      "median": 29
+    },
+    "TTFB": {
+      "key": "server-response-time",
+      "unit": "ms",
+      "run1": 8.747,
+      "run2": 9,
+      "run3": 9,
+      "avg": 8.915666666666667,
+      "median": 9
+    },
+    "INP": {
+      "key": "interaction-to-next-paint",
+      "unit": "ms",
+      "run1": null,
+      "run2": null,
+      "run3": null,
+      "avg": null,
+      "median": null
+    },
+    "INP(experimental)": {
+      "key": "experimental-interaction-to-next-paint",
+      "unit": "ms",
+      "run1": null,
+      "run2": null,
+      "run3": null,
+      "avg": null,
+      "median": null
+    }
+  }
+}
